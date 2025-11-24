@@ -1,0 +1,44 @@
+{
+  "version": "1.0.0",
+  "type": "Collection",
+  "name": "E-Commerce API",
+  "description": "API endpoints for E-Commerce product system",
+  "items": [
+    {
+      "name": "Get All Products",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/products",
+        "description": "Fetch all products with details including images, prices, ratings"
+      },
+      "response": {
+        "status": 200,
+        "body": "[{\"id\": 1, \"name\": \"Seeds of Orange Organic Quinoa Brown\", \"price\": 2.51, \"originalPrice\": 5.0, \"image\": \"uploads/products/orange-seeds.jpg\", \"rating\": 4, \"reviewCount\": 324, \"category\": \"Fruits\", \"badge\": \"Hot\", \"badgeColor\": \"#FF6B6B\", \"productSource\": \"Hala Foods\"}, {\"id\": 2, \"name\": \"All Natural Italian-Style Chicken Breasts\", \"price\": 2.51, \"originalPrice\": 5.0, \"image\": \"uploads/products/chicken.jpg\", \"rating\": 5, \"reviewCount\": 245, \"category\": \"Meats\", \"badge\": \"Sale\", \"badgeColor\": \"#FF9999\", \"productSource\": \"Hala Foods\"}, {\"id\": 3, \"name\": \"Oranges Fresh Organic\", \"price\": 2.51, \"image\": \"uploads/products/oranges.jpg\", \"rating\": 4, \"reviewCount\": 120, \"category\": \"Fruits\", \"badge\": null, \"productSource\": \"Hala Foods\"}, {\"id\": 4, \"name\": \"Angus Bioscience/Knapp Sweet & Salty Salmon\", \"price\": 2.51, \"image\": \"uploads/products/salmon.jpg\", \"rating\": 4, \"reviewCount\": 210, \"category\": \"Fish\", \"badge\": \"Hot\", \"badgeColor\": \"#FFD700\", \"productSource\": \"Hala Foods\"}, {\"id\": 5, \"name\": \"Faeller Farms Tabouli Crispy Classic Buffalo Wings\", \"price\": 2.51, \"image\": \"uploads/products/wings.jpg\", \"rating\": 5, \"reviewCount\": 189, \"category\": \"Meats\", \"badge\": null, \"productSource\": \"Hala Foods\"}, {\"id\": 6, \"name\": \"Blue Diamond Almonds Lightly Salted Vegetables\", \"price\": 2.51, \"originalPrice\": 4.0, \"image\": \"uploads/products/almonds.jpg\", \"rating\": 4, \"reviewCount\": 156, \"category\": \"Snacks\", \"badge\": \"Sale\", \"badgeColor\": \"#FF6B6B\", \"productSource\": \"Hala Foods\"}, {\"id\": 7, \"name\": \"Fresh Complete Vanilla Greek Yogurt\", \"price\": 2.51, \"image\": \"uploads/products/yogurt.jpg\", \"rating\": 4, \"reviewCount\": 134, \"category\": \"Dairy\", \"badge\": null, \"productSource\": \"Hala Foods\"}, {\"id\": 8, \"name\": \"Farmer Harvest Ale - 2 Bottle - 200ml - 400g\", \"price\": 2.51, \"image\": \"uploads/products/ale.jpg\", \"rating\": 3, \"reviewCount\": 78, \"category\": \"Beverages\", \"badge\": null, \"productSource\": \"Hala Foods\"}, {\"id\": 9, \"name\": \"Italian Spicy Stuffed Avocado Salmon\", \"price\": 2.51, \"image\": \"uploads/products/avocado.jpg\", \"rating\": 4, \"reviewCount\": 267, \"category\": \"Fish\", \"badge\": \"Hot\", \"badgeColor\": \"#FFD700\", \"productSource\": \"Hala Foods\"}, {\"id\": 10, \"name\": \"Red Onion Caramel Core Ice Cream Ketchup\", \"price\": 2.51, \"originalPrice\": 3.5, \"image\": \"uploads/products/ice-cream.jpg\", \"rating\": 5, \"reviewCount\": 445, \"category\": \"Desserts\", \"badge\": \"Sale\", \"badgeColor\": \"#FF9999\", \"productSource\": \"Hala Foods\"}]"
+      }
+    },
+    {
+      "name": "Get Product by Category",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/products?category=Fruits",
+        "description": "Fetch products filtered by category"
+      },
+      "response": {
+        "status": 200,
+        "body": "[{\"id\": 1, \"name\": \"Seeds of Orange Organic Quinoa Brown\", \"price\": 2.51, \"originalPrice\": 5.0, \"image\": \"uploads/products/orange-seeds.jpg\", \"rating\": 4, \"reviewCount\": 324, \"category\": \"Fruits\", \"badge\": \"Hot\", \"badgeColor\": \"#FF6B6B\", \"productSource\": \"Hala Foods\"}, {\"id\": 3, \"name\": \"Oranges Fresh Organic\", \"price\": 2.51, \"image\": \"uploads/products/oranges.jpg\", \"rating\": 4, \"reviewCount\": 120, \"category\": \"Fruits\", \"badge\": null, \"productSource\": \"Hala Foods\"}]"
+      }
+    },
+    {
+      "name": "Get Single Product",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/products/1",
+        "description": "Fetch a single product by ID"
+      },
+      "response": {
+        "status": 200,
+        "body": "{\"id\": 1, \"name\": \"Seeds of Orange Organic Quinoa Brown\", \"price\": 2.51, \"originalPrice\": 5.0, \"image\": \"uploads/products/orange-seeds.jpg\", \"rating\": 4, \"reviewCount\": 324, \"category\": \"Fruits\", \"badge\": \"Hot\", \"badgeColor\": \"#FF6B6B\", \"productSource\": \"Hala Foods\"}"
+      }
+    }
+  ]
+}
