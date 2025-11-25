@@ -1,65 +1,11 @@
-<script>
-import CategoryComponent from './components/CategoryComponent.vue'
-import PromotionComponent from './components/PromotionComponent.vue'
-import ProductsListComponent from './components/ProductsListComponent.vue'
-import { useProductStore } from './stores/product'
-export default {
-  name: 'App',
-  components: {
-    CategoryComponent,
-    PromotionComponent,
-    ProductsListComponent,
-  },
-  setup() {
-    const productStore = useProductStore()
-    return {
-      productStore,
-    }
-  },
-  async mounted() {
-    await this.productStore.fetchCategories()
-    await this.productStore.fetchPromotion()
-    await this.productStore.fetchProducts()
-  },
-}
-</script>
-
 <template>
   <div>
-    <div class="category-wrapper">
-      <CategoryComponent
-        v-for="category in productStore.categories"
-        :key="category['id']"
-        :title="category['name']"
-        :product-count="category['productCount']"
-        :color="category['color']"
-        :image="'http://localhost:3000/' + category['image']"
-      />
-    </div>
-    <div class="promotion-wrapper">
-      <PromotionComponent
-        v-for="promotion in productStore.promotions"
-        :key="promotion['id']"
-        :title="promotion['title']"
-        :image="'http://localhost:3000/' + promotion['image']"
-        :container-color="promotion['color']"
-        :button-color="promotion['buttonColor']"
-      />
-    </div>
-    <ProductsListComponent />
+    <router-view />
   </div>
 </template>
 
-<style scoped>
-.category-wrapper {
-  display: flex;
-  flex-direction: row;
-  gap: 15px;
+<script>
+export default {
+  name: 'App',
 }
-.promotion-wrapper {
-  margin-top: 70px;
-  display: flex;
-  flex-direction: row;
-  gap: 24px;
-}
-</style>
+</script>

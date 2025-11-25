@@ -76,7 +76,7 @@ export default {
         const images = JSON.parse(imageString)
         return Array.isArray(images) ? images : []
       } catch (e) {
-        return []
+        console.error('Error parsing images:', e)
       }
     },
   },

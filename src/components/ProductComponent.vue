@@ -41,7 +41,7 @@ export default {
     },
     name: {
       type: String,
-      required: true,
+      default: 'Unknown Product',
     },
     image: {
       type: String,
@@ -49,7 +49,7 @@ export default {
     },
     price: {
       type: Number,
-      required: true,
+      default: 0,
     },
     originalPrice: {
       type: Number,
